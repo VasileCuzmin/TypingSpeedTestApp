@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Speed Test App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container-fluid my-5">
+      <div class="text-center">
+        <header>
+          <h1>Speed Test App</h1>
+        </header>
+        <div class="row">
+          <div class="col-3 measurement">
+            <div class="meas-container">
+              <div class="typingIcon">
+                <img src="images/speedometer.png" width="50" />
+              </div>
+              <div id="wpm" class="value">0</div>
+              <div id="wpm" class="title"><span>WPM</span></div>
+            </div>
+            <div class="change"><span id="wpmChange"></span></div>
+          </div>
+
+          <div class="col-3 measurement">
+            <div class="meas-container">
+              <div class="typingIcon">
+                <img src="images/typing-board.png" width="50" />
+              </div>
+              <div id="cpm" class="value">0</div>
+              <div id="cpm" class="title"><span>CPM</span></div>
+            </div>
+            <div class="change"><span id="cpmChange"></span></div>
+          </div>
+
+          <div class="col-3 measurement">
+            <div class="meas-container">
+              <div class="typingIcon">
+                <img src="images/accuracy.png" width="50" />
+              </div>
+              <div id="accuracy" class="value">0%</div>
+              <div id="accuracy" class="title"><span>Accuracy</span></div>
+            </div>
+            <div class="change"><span id="accuracyChange"></span></div>
+          </div>
+
+          <div class="col-3 measurement">
+            <div class="meas-container">
+              <div class="typingIcon">
+                <img src="images/clock.png" width="50" />
+              </div>
+              <div id="timeLeft" class="value">60</div>
+              <div id="timeLeft" class="title"><span>Time Left</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Test Words -->
+
+        <div id="content" class="text-center">
+          wordsdfsdf asdfasdfasd sdfsdf sdf
+        </div>
+
+        <div>
+          <input
+            type="text"
+            id="input"
+            class="text-center"
+            placeholder="Start typing..."
+          />
+        </div>
+
+        <div class="keyboard"></div>
+
+        <!-- restart -->
+        <div class="restart">
+          <button id="restartBtn" class="btn btn-primary btn-lg" onclick="location.reload()">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript" src="main.js"></script>
+    <script type="text/javascript" src="dataModule.js"></script>
+    <script type="text/javascript" src="UIModule.js"></script>
+    <script type="text/javascript" src="certificateModule.js"></script>
+    <script type="text/javascript" src="wordsModule.js"></script>
+    <script type="text/javascript" src="eventsModule.js"></script>
+  </body>
+</html>

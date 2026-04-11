@@ -1,0 +1,89 @@
+/* Typing Speed Test App Styles */
+
+body {
+  background: url("images/aurora.jpg") no-repeat center center fixed;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+.meas-container {
+  background-color: rgba(236, 34, 202, 0.5);
+}
+
+.row {
+  font-size: 30px;
+}
+
+.title {
+  font-size: 14px;
+}
+
+.typingIcon {
+  height: 50px;
+}
+
+#content {
+  height: 120px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 10px auto;
+  font-size: 45px;
+  overflow: hidden;
+  padding: 0 5px;
+  line-height: 50px;
+}
+
+.change {
+  height: 25px;
+  font-size: 16px;
+}
+
+#input {
+  background-color: rgba(255, 255, 255, 0.3);
+  width: 100%;
+  font-size: 30px;
+  padding: 10px;
+  color: rgb(1, 226, 182);
+}
+
+.keyboard {
+  min-height: 800px;
+  max-height: 900px;
+  background: url("images/keyboard.png") no-repeat center center scroll;
+  background-size: contain;
+  margin-top: -200px;
+}
+
+.restart {
+  margin-top: -200px;
+  opacity: 0.5;
+}
+
+.btn-primary {
+  background-color: rgba(236, 34, 202, 0.5);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.btn-primary:active,
+.btn-primary:focus,
+.btn-primary:hover {
+  background-color: rgba(236, 34, 202, 0.8);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  opacity: 1;
+}
