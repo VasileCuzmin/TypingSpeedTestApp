@@ -87,3 +87,19 @@ body {
   cursor: pointer;
   opacity: 1;
 }
+
+.scoreDown,
+.scoreUp {
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.scoreUp {
+  background: greenyellow;
+  color: black;
+}
+
+.scoreDown {
+  background: mediumvioletred;
+}

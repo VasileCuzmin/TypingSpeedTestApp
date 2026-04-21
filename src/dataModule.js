@@ -1,4 +1,41 @@
 var dataModule = (function () {
+
+    var lineReturn = "|";
+
+    var shuffleArray = function (array) {
+        var newArray = [];
+        while (array.length > 0) {
+            var randomIndex = Math.floor(Math.random() * array.length)
+            newArray.push(array[randomIndex]);
+            //array.splice(randomIndex, 1);
+            array = array.filter(item => item !== array[randomIndex]);
+        }
+
+        return newArray;
+    };
+
+    String.prototype.capitalize = function () {
+        return this.charAt(0).toUpperCase() + this.slice(1)
+    }
+
+    var capitalizeRamdom = function (arrayOfStrings) {
+        return arrayOfStrings.map(currentWord => {
+            var x = Math.floor(4 * Math.random());
+
+            // 25% chance to capitalize the word
+            x === 3 ? currentWord.capitalize() : currentWord;
+        })
+    }
+
+    var addRandomPunctuation = function (arrayOfStrings) {
+        var items = [lineReturn, ",", ".", "!", "?", "", "", "", "", ""]; // 50% chance to add punctuation, 50% chance to add nothing
+
+        return arrayOfStrings.map(currentWord => {
+            var randomPunctuation = items[Math.floor(Math.random() * items.length)];
+            return currentWord + randomPunctuation;
+        })
+    }
+
     var appData = {
         indicators: {
             testStarted: false,
@@ -61,10 +98,17 @@ var dataModule = (function () {
         },
 
 
-        fillListOfTestWords: function (x) { //fills the testWords array with x random words from the wordList array
-
+        fillListOfTestWords: function (textNumber, words) { //fills the testWords array with x random words from the wordList array
+            var result = words.split(" ");
+            if (textNumber == 0) {
+                result = shuffleArray(result);
+                result = capitalizeRamdom(result);
+                result = addRandomPunctuation(result);
+            }
+            appData.words.testWords = result;
         },
         getListOfTestWords: function () { //returns the testWords array
+            return appData.words.testWords;
         },
         moveToNextWord: function () { //moves the currentWordIndex to the next index and updates the currentWord property to the next word in the testWords array
 
